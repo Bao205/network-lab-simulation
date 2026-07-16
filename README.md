@@ -1,4 +1,4 @@
-# Enterprise Network Lab Simulation
+# Network Lab Simulation
 
 A segmented enterprise network built from scratch in VMware: firewall/router, VLAN-style network isolation, Active Directory Domain Services, and a verified firewall policy enforcing one-way segmentation between a trusted "Admin" network and an untrusted "Guest" network.
 
